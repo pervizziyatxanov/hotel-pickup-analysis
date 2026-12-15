@@ -1,0 +1,1120 @@
+hotel,arrival_date_year,arrival_date_month,market_segment,lead_band,bookings,cancelled
+City Hotel,2015,August,Complementary,0-7,30,1
+City Hotel,2015,August,Complementary,8-30,3,0
+City Hotel,2015,August,Corporate,0-7,41,18
+City Hotel,2015,August,Corporate,8-30,37,5
+City Hotel,2015,August,Direct,0-7,208,21
+City Hotel,2015,August,Direct,8-30,34,2
+City Hotel,2015,August,Direct,91+,4,2
+City Hotel,2015,August,Groups,0-7,36,5
+City Hotel,2015,August,Groups,8-30,74,32
+City Hotel,2015,August,Groups,31-90,294,78
+City Hotel,2015,August,Groups,91+,722,712
+City Hotel,2015,August,Offline TA/TO,0-7,73,38
+City Hotel,2015,August,Offline TA/TO,8-30,13,1
+City Hotel,2015,August,Offline TA/TO,31-90,142,71
+City Hotel,2015,August,Offline TA/TO,91+,206,134
+City Hotel,2015,August,Online TA,0-7,311,27
+City Hotel,2015,August,Online TA,8-30,110,34
+City Hotel,2015,August,Online TA,31-90,17,9
+City Hotel,2015,August,Online TA,91+,123,40
+City Hotel,2015,August,Undefined,0-7,2,2
+City Hotel,2015,December,Complementary,0-7,21,1
+City Hotel,2015,December,Complementary,8-30,7,0
+City Hotel,2015,December,Complementary,31-90,2,0
+City Hotel,2015,December,Corporate,0-7,43,0
+City Hotel,2015,December,Corporate,8-30,49,9
+City Hotel,2015,December,Corporate,31-90,15,3
+City Hotel,2015,December,Direct,0-7,86,9
+City Hotel,2015,December,Direct,8-30,45,17
+City Hotel,2015,December,Direct,31-90,57,18
+City Hotel,2015,December,Direct,91+,7,0
+City Hotel,2015,December,Groups,0-7,3,1
+City Hotel,2015,December,Groups,8-30,16,0
+City Hotel,2015,December,Groups,31-90,52,24
+City Hotel,2015,December,Groups,91+,127,98
+City Hotel,2015,December,Offline TA/TO,0-7,86,4
+City Hotel,2015,December,Offline TA/TO,8-30,105,31
+City Hotel,2015,December,Offline TA/TO,31-90,266,200
+City Hotel,2015,December,Offline TA/TO,91+,169,100
+City Hotel,2015,December,Online TA,0-7,98,7
+City Hotel,2015,December,Online TA,8-30,156,49
+City Hotel,2015,December,Online TA,31-90,162,55
+City Hotel,2015,December,Online TA,91+,82,42
+City Hotel,2015,July,Complementary,0-7,4,0
+City Hotel,2015,July,Complementary,31-90,1,1
+City Hotel,2015,July,Corporate,0-7,4,0
+City Hotel,2015,July,Direct,0-7,13,1
+City Hotel,2015,July,Direct,31-90,9,9
+City Hotel,2015,July,Direct,91+,1,1
+City Hotel,2015,July,Groups,0-7,8,2
+City Hotel,2015,July,Groups,8-30,185,75
+City Hotel,2015,July,Groups,31-90,13,5
+City Hotel,2015,July,Groups,91+,707,591
+City Hotel,2015,July,Offline TA/TO,0-7,10,0
+City Hotel,2015,July,Offline TA/TO,31-90,6,0
+City Hotel,2015,July,Offline TA/TO,91+,236,90
+City Hotel,2015,July,Online TA,8-30,1,1
+City Hotel,2015,July,Online TA,31-90,73,54
+City Hotel,2015,July,Online TA,91+,127,109
+City Hotel,2015,November,Complementary,0-7,16,3
+City Hotel,2015,November,Complementary,8-30,2,1
+City Hotel,2015,November,Corporate,0-7,51,5
+City Hotel,2015,November,Corporate,8-30,54,22
+City Hotel,2015,November,Corporate,31-90,6,0
+City Hotel,2015,November,Direct,0-7,63,11
+City Hotel,2015,November,Direct,8-30,28,7
+City Hotel,2015,November,Direct,31-90,10,6
+City Hotel,2015,November,Direct,91+,1,1
+City Hotel,2015,November,Groups,0-7,18,4
+City Hotel,2015,November,Groups,8-30,2,2
+City Hotel,2015,November,Groups,31-90,83,29
+City Hotel,2015,November,Groups,91+,289,88
+City Hotel,2015,November,Offline TA/TO,0-7,25,4
+City Hotel,2015,November,Offline TA/TO,8-30,38,1
+City Hotel,2015,November,Offline TA/TO,31-90,234,38
+City Hotel,2015,November,Offline TA/TO,91+,4,0
+City Hotel,2015,November,Online TA,0-7,87,4
+City Hotel,2015,November,Online TA,8-30,102,34
+City Hotel,2015,November,Online TA,31-90,107,33
+City Hotel,2015,November,Online TA,91+,15,8
+City Hotel,2015,October,Complementary,0-7,17,5
+City Hotel,2015,October,Complementary,8-30,3,1
+City Hotel,2015,October,Complementary,31-90,1,1
+City Hotel,2015,October,Corporate,0-7,59,5
+City Hotel,2015,October,Corporate,8-30,50,1
+City Hotel,2015,October,Corporate,31-90,4,0
+City Hotel,2015,October,Direct,0-7,97,13
+City Hotel,2015,October,Direct,8-30,71,20
+City Hotel,2015,October,Direct,31-90,20,8
+City Hotel,2015,October,Direct,91+,1,0
+City Hotel,2015,October,Groups,0-7,50,2
+City Hotel,2015,October,Groups,8-30,87,48
+City Hotel,2015,October,Groups,31-90,286,88
+City Hotel,2015,October,Groups,91+,541,474
+City Hotel,2015,October,Offline TA/TO,0-7,95,10
+City Hotel,2015,October,Offline TA/TO,8-30,283,80
+City Hotel,2015,October,Offline TA/TO,31-90,307,62
+City Hotel,2015,October,Offline TA/TO,91+,644,356
+City Hotel,2015,October,Online TA,0-7,145,16
+City Hotel,2015,October,Online TA,8-30,255,54
+City Hotel,2015,October,Online TA,31-90,319,69
+City Hotel,2015,October,Online TA,91+,51,8
+City Hotel,2015,September,Complementary,0-7,23,0
+City Hotel,2015,September,Complementary,8-30,1,0
+City Hotel,2015,September,Complementary,31-90,1,0
+City Hotel,2015,September,Corporate,0-7,96,35
+City Hotel,2015,September,Corporate,8-30,15,1
+City Hotel,2015,September,Corporate,31-90,42,10
+City Hotel,2015,September,Direct,0-7,130,12
+City Hotel,2015,September,Direct,8-30,70,8
+City Hotel,2015,September,Direct,31-90,10,1
+City Hotel,2015,September,Direct,91+,3,0
+City Hotel,2015,September,Groups,0-7,64,12
+City Hotel,2015,September,Groups,8-30,151,12
+City Hotel,2015,September,Groups,31-90,504,271
+City Hotel,2015,September,Groups,91+,637,598
+City Hotel,2015,September,Offline TA/TO,0-7,66,14
+City Hotel,2015,September,Offline TA/TO,8-30,107,55
+City Hotel,2015,September,Offline TA/TO,31-90,445,110
+City Hotel,2015,September,Offline TA/TO,91+,442,278
+City Hotel,2015,September,Online TA,0-7,225,27
+City Hotel,2015,September,Online TA,8-30,327,59
+City Hotel,2015,September,Online TA,31-90,115,22
+City Hotel,2015,September,Online TA,91+,55,18
+City Hotel,2016,April,Aviation,0-7,20,3
+City Hotel,2016,April,Aviation,8-30,5,0
+City Hotel,2016,April,Complementary,0-7,10,1
+City Hotel,2016,April,Complementary,8-30,3,1
+City Hotel,2016,April,Complementary,31-90,1,0
+City Hotel,2016,April,Corporate,0-7,44,5
+City Hotel,2016,April,Corporate,8-30,16,1
+City Hotel,2016,April,Corporate,31-90,9,2
+City Hotel,2016,April,Direct,0-7,74,8
+City Hotel,2016,April,Direct,8-30,21,4
+City Hotel,2016,April,Direct,31-90,56,10
+City Hotel,2016,April,Direct,91+,39,11
+City Hotel,2016,April,Groups,0-7,2,0
+City Hotel,2016,April,Groups,8-30,25,2
+City Hotel,2016,April,Groups,31-90,1,0
+City Hotel,2016,April,Groups,91+,460,339
+City Hotel,2016,April,Offline TA/TO,0-7,42,7
+City Hotel,2016,April,Offline TA/TO,8-30,40,6
+City Hotel,2016,April,Offline TA/TO,31-90,179,24
+City Hotel,2016,April,Offline TA/TO,91+,600,440
+City Hotel,2016,April,Online TA,0-7,248,38
+City Hotel,2016,April,Online TA,8-30,331,148
+City Hotel,2016,April,Online TA,31-90,936,367
+City Hotel,2016,April,Online TA,91+,399,122
+City Hotel,2016,August,Complementary,0-7,5,0
+City Hotel,2016,August,Complementary,8-30,4,1
+City Hotel,2016,August,Complementary,91+,3,0
+City Hotel,2016,August,Corporate,0-7,33,2
+City Hotel,2016,August,Corporate,8-30,9,1
+City Hotel,2016,August,Corporate,31-90,3,2
+City Hotel,2016,August,Corporate,91+,6,1
+City Hotel,2016,August,Direct,0-7,84,4
+City Hotel,2016,August,Direct,8-30,53,6
+City Hotel,2016,August,Direct,31-90,49,17
+City Hotel,2016,August,Direct,91+,137,40
+City Hotel,2016,August,Groups,0-7,1,1
+City Hotel,2016,August,Groups,8-30,1,1
+City Hotel,2016,August,Groups,91+,231,221
+City Hotel,2016,August,Offline TA/TO,0-7,21,1
+City Hotel,2016,August,Offline TA/TO,8-30,19,3
+City Hotel,2016,August,Offline TA/TO,31-90,56,7
+City Hotel,2016,August,Offline TA/TO,91+,341,78
+City Hotel,2016,August,Online TA,0-7,266,36
+City Hotel,2016,August,Online TA,8-30,275,88
+City Hotel,2016,August,Online TA,31-90,457,174
+City Hotel,2016,August,Online TA,91+,1324,563
+City Hotel,2016,December,Complementary,0-7,16,5
+City Hotel,2016,December,Complementary,8-30,8,1
+City Hotel,2016,December,Complementary,31-90,4,0
+City Hotel,2016,December,Complementary,91+,1,0
+City Hotel,2016,December,Corporate,0-7,53,2
+City Hotel,2016,December,Corporate,8-30,53,7
+City Hotel,2016,December,Corporate,31-90,5,0
+City Hotel,2016,December,Corporate,91+,4,4
+City Hotel,2016,December,Direct,0-7,80,15
+City Hotel,2016,December,Direct,8-30,40,13
+City Hotel,2016,December,Direct,31-90,40,11
+City Hotel,2016,December,Direct,91+,35,11
+City Hotel,2016,December,Groups,8-30,29,28
+City Hotel,2016,December,Groups,31-90,18,18
+City Hotel,2016,December,Groups,91+,86,86
+City Hotel,2016,December,Offline TA/TO,0-7,32,2
+City Hotel,2016,December,Offline TA/TO,8-30,47,1
+City Hotel,2016,December,Offline TA/TO,31-90,142,13
+City Hotel,2016,December,Offline TA/TO,91+,179,96
+City Hotel,2016,December,Online TA,0-7,219,23
+City Hotel,2016,December,Online TA,8-30,366,157
+City Hotel,2016,December,Online TA,31-90,497,242
+City Hotel,2016,December,Online TA,91+,524,337
+City Hotel,2016,February,Aviation,0-7,1,0
+City Hotel,2016,February,Complementary,0-7,14,2
+City Hotel,2016,February,Complementary,8-30,3,1
+City Hotel,2016,February,Complementary,31-90,1,0
+City Hotel,2016,February,Corporate,0-7,88,7
+City Hotel,2016,February,Corporate,8-30,59,3
+City Hotel,2016,February,Corporate,31-90,12,3
+City Hotel,2016,February,Corporate,91+,119,71
+City Hotel,2016,February,Direct,0-7,130,21
+City Hotel,2016,February,Direct,8-30,44,10
+City Hotel,2016,February,Direct,31-90,57,7
+City Hotel,2016,February,Direct,91+,7,0
+City Hotel,2016,February,Groups,0-7,1,1
+City Hotel,2016,February,Groups,8-30,1,0
+City Hotel,2016,February,Groups,31-90,222,183
+City Hotel,2016,February,Offline TA/TO,0-7,132,71
+City Hotel,2016,February,Offline TA/TO,8-30,93,4
+City Hotel,2016,February,Offline TA/TO,31-90,107,59
+City Hotel,2016,February,Offline TA/TO,91+,248,162
+City Hotel,2016,February,Online TA,0-7,313,61
+City Hotel,2016,February,Online TA,8-30,389,145
+City Hotel,2016,February,Online TA,31-90,301,102
+City Hotel,2016,February,Online TA,91+,29,17
+City Hotel,2016,January,Complementary,0-7,28,2
+City Hotel,2016,January,Complementary,31-90,1,0
+City Hotel,2016,January,Corporate,0-7,56,2
+City Hotel,2016,January,Corporate,8-30,20,4
+City Hotel,2016,January,Corporate,31-90,33,6
+City Hotel,2016,January,Direct,0-7,92,10
+City Hotel,2016,January,Direct,8-30,35,10
+City Hotel,2016,January,Direct,31-90,13,2
+City Hotel,2016,January,Direct,91+,3,1
+City Hotel,2016,January,Groups,0-7,2,0
+City Hotel,2016,January,Groups,31-90,94,68
+City Hotel,2016,January,Groups,91+,65,65
+City Hotel,2016,January,Offline TA/TO,0-7,32,1
+City Hotel,2016,January,Offline TA/TO,8-30,64,8
+City Hotel,2016,January,Offline TA/TO,31-90,112,22
+City Hotel,2016,January,Offline TA/TO,91+,130,72
+City Hotel,2016,January,Online TA,0-7,246,24
+City Hotel,2016,January,Online TA,8-30,231,104
+City Hotel,2016,January,Online TA,31-90,96,27
+City Hotel,2016,January,Online TA,91+,11,10
+City Hotel,2016,July,Aviation,0-7,3,0
+City Hotel,2016,July,Complementary,0-7,13,1
+City Hotel,2016,July,Complementary,8-30,2,0
+City Hotel,2016,July,Corporate,0-7,50,2
+City Hotel,2016,July,Corporate,8-30,32,4
+City Hotel,2016,July,Corporate,31-90,25,4
+City Hotel,2016,July,Corporate,91+,5,0
+City Hotel,2016,July,Direct,0-7,70,4
+City Hotel,2016,July,Direct,8-30,25,5
+City Hotel,2016,July,Direct,31-90,51,16
+City Hotel,2016,July,Direct,91+,124,14
+City Hotel,2016,July,Groups,8-30,4,0
+City Hotel,2016,July,Groups,31-90,6,5
+City Hotel,2016,July,Groups,91+,262,206
+City Hotel,2016,July,Offline TA/TO,0-7,20,5
+City Hotel,2016,July,Offline TA/TO,8-30,24,2
+City Hotel,2016,July,Offline TA/TO,31-90,86,14
+City Hotel,2016,July,Offline TA/TO,91+,394,116
+City Hotel,2016,July,Online TA,0-7,153,20
+City Hotel,2016,July,Online TA,8-30,190,63
+City Hotel,2016,July,Online TA,31-90,478,184
+City Hotel,2016,July,Online TA,91+,1114,378
+City Hotel,2016,June,Aviation,0-7,6,1
+City Hotel,2016,June,Complementary,0-7,17,2
+City Hotel,2016,June,Complementary,8-30,3,0
+City Hotel,2016,June,Complementary,31-90,1,0
+City Hotel,2016,June,Corporate,0-7,35,3
+City Hotel,2016,June,Corporate,8-30,58,13
+City Hotel,2016,June,Corporate,31-90,7,1
+City Hotel,2016,June,Corporate,91+,4,0
+City Hotel,2016,June,Direct,0-7,73,4
+City Hotel,2016,June,Direct,8-30,30,9
+City Hotel,2016,June,Direct,31-90,41,13
+City Hotel,2016,June,Direct,91+,56,3
+City Hotel,2016,June,Groups,0-7,2,1
+City Hotel,2016,June,Groups,8-30,6,1
+City Hotel,2016,June,Groups,31-90,40,0
+City Hotel,2016,June,Groups,91+,411,332
+City Hotel,2016,June,Offline TA/TO,0-7,63,4
+City Hotel,2016,June,Offline TA/TO,8-30,99,72
+City Hotel,2016,June,Offline TA/TO,31-90,374,249
+City Hotel,2016,June,Offline TA/TO,91+,1034,492
+City Hotel,2016,June,Online TA,0-7,261,25
+City Hotel,2016,June,Online TA,8-30,303,105
+City Hotel,2016,June,Online TA,31-90,496,208
+City Hotel,2016,June,Online TA,91+,503,182
+City Hotel,2016,March,Aviation,0-7,3,0
+City Hotel,2016,March,Complementary,0-7,23,3
+City Hotel,2016,March,Complementary,91+,2,0
+City Hotel,2016,March,Corporate,0-7,90,6
+City Hotel,2016,March,Corporate,8-30,56,7
+City Hotel,2016,March,Corporate,31-90,27,0
+City Hotel,2016,March,Direct,0-7,96,3
+City Hotel,2016,March,Direct,8-30,26,12
+City Hotel,2016,March,Direct,31-90,79,12
+City Hotel,2016,March,Direct,91+,19,1
+City Hotel,2016,March,Groups,0-7,47,7
+City Hotel,2016,March,Groups,8-30,20,3
+City Hotel,2016,March,Groups,31-90,45,12
+City Hotel,2016,March,Groups,91+,255,236
+City Hotel,2016,March,Offline TA/TO,0-7,77,4
+City Hotel,2016,March,Offline TA/TO,8-30,106,12
+City Hotel,2016,March,Offline TA/TO,31-90,228,87
+City Hotel,2016,March,Offline TA/TO,91+,243,134
+City Hotel,2016,March,Online TA,0-7,256,43
+City Hotel,2016,March,Online TA,8-30,312,124
+City Hotel,2016,March,Online TA,31-90,917,361
+City Hotel,2016,March,Online TA,91+,119,41
+City Hotel,2016,May,Aviation,0-7,15,4
+City Hotel,2016,May,Aviation,8-30,14,7
+City Hotel,2016,May,Complementary,0-7,18,1
+City Hotel,2016,May,Complementary,8-30,2,1
+City Hotel,2016,May,Complementary,31-90,2,0
+City Hotel,2016,May,Corporate,0-7,99,5
+City Hotel,2016,May,Corporate,8-30,31,10
+City Hotel,2016,May,Corporate,31-90,57,15
+City Hotel,2016,May,Corporate,91+,39,38
+City Hotel,2016,May,Direct,0-7,80,12
+City Hotel,2016,May,Direct,8-30,42,7
+City Hotel,2016,May,Direct,31-90,62,22
+City Hotel,2016,May,Direct,91+,66,11
+City Hotel,2016,May,Groups,0-7,1,0
+City Hotel,2016,May,Groups,31-90,72,33
+City Hotel,2016,May,Groups,91+,642,372
+City Hotel,2016,May,Offline TA/TO,0-7,110,2
+City Hotel,2016,May,Offline TA/TO,8-30,74,22
+City Hotel,2016,May,Offline TA/TO,31-90,134,19
+City Hotel,2016,May,Offline TA/TO,91+,475,317
+City Hotel,2016,May,Online TA,0-7,206,26
+City Hotel,2016,May,Online TA,8-30,331,118
+City Hotel,2016,May,Online TA,31-90,517,209
+City Hotel,2016,May,Online TA,91+,587,185
+City Hotel,2016,November,Aviation,0-7,12,3
+City Hotel,2016,November,Aviation,8-30,1,1
+City Hotel,2016,November,Complementary,0-7,13,1
+City Hotel,2016,November,Complementary,8-30,6,0
+City Hotel,2016,November,Complementary,31-90,7,2
+City Hotel,2016,November,Complementary,91+,2,0
+City Hotel,2016,November,Corporate,0-7,93,9
+City Hotel,2016,November,Corporate,8-30,37,7
+City Hotel,2016,November,Corporate,31-90,11,1
+City Hotel,2016,November,Corporate,91+,14,7
+City Hotel,2016,November,Direct,0-7,51,7
+City Hotel,2016,November,Direct,8-30,55,13
+City Hotel,2016,November,Direct,31-90,76,15
+City Hotel,2016,November,Direct,91+,19,6
+City Hotel,2016,November,Groups,0-7,14,0
+City Hotel,2016,November,Groups,8-30,15,3
+City Hotel,2016,November,Groups,31-90,74,52
+City Hotel,2016,November,Groups,91+,446,351
+City Hotel,2016,November,Offline TA/TO,0-7,32,1
+City Hotel,2016,November,Offline TA/TO,8-30,58,10
+City Hotel,2016,November,Offline TA/TO,31-90,164,5
+City Hotel,2016,November,Offline TA/TO,91+,340,310
+City Hotel,2016,November,Online TA,0-7,166,27
+City Hotel,2016,November,Online TA,8-30,437,133
+City Hotel,2016,November,Online TA,31-90,683,258
+City Hotel,2016,November,Online TA,91+,296,138
+City Hotel,2016,October,Aviation,0-7,23,2
+City Hotel,2016,October,Aviation,8-30,6,1
+City Hotel,2016,October,Complementary,0-7,15,2
+City Hotel,2016,October,Complementary,8-30,5,0
+City Hotel,2016,October,Complementary,31-90,2,1
+City Hotel,2016,October,Complementary,91+,2,0
+City Hotel,2016,October,Corporate,0-7,51,5
+City Hotel,2016,October,Corporate,8-30,40,4
+City Hotel,2016,October,Corporate,31-90,21,0
+City Hotel,2016,October,Corporate,91+,6,5
+City Hotel,2016,October,Direct,0-7,84,13
+City Hotel,2016,October,Direct,8-30,49,8
+City Hotel,2016,October,Direct,31-90,41,10
+City Hotel,2016,October,Direct,91+,66,29
+City Hotel,2016,October,Groups,0-7,2,0
+City Hotel,2016,October,Groups,8-30,29,15
+City Hotel,2016,October,Groups,31-90,31,24
+City Hotel,2016,October,Groups,91+,440,404
+City Hotel,2016,October,Offline TA/TO,0-7,39,3
+City Hotel,2016,October,Offline TA/TO,8-30,95,6
+City Hotel,2016,October,Offline TA/TO,31-90,345,189
+City Hotel,2016,October,Offline TA/TO,91+,745,361
+City Hotel,2016,October,Online TA,0-7,207,14
+City Hotel,2016,October,Online TA,8-30,283,90
+City Hotel,2016,October,Online TA,31-90,609,247
+City Hotel,2016,October,Online TA,91+,983,514
+City Hotel,2016,September,Aviation,0-7,13,4
+City Hotel,2016,September,Aviation,8-30,5,3
+City Hotel,2016,September,Complementary,0-7,15,1
+City Hotel,2016,September,Complementary,8-30,5,0
+City Hotel,2016,September,Complementary,31-90,4,0
+City Hotel,2016,September,Corporate,0-7,70,5
+City Hotel,2016,September,Corporate,8-30,31,5
+City Hotel,2016,September,Corporate,31-90,12,6
+City Hotel,2016,September,Corporate,91+,13,4
+City Hotel,2016,September,Direct,0-7,90,19
+City Hotel,2016,September,Direct,8-30,71,11
+City Hotel,2016,September,Direct,31-90,50,6
+City Hotel,2016,September,Direct,91+,39,8
+City Hotel,2016,September,Groups,0-7,11,4
+City Hotel,2016,September,Groups,8-30,5,2
+City Hotel,2016,September,Groups,31-90,103,60
+City Hotel,2016,September,Groups,91+,465,363
+City Hotel,2016,September,Offline TA/TO,0-7,33,6
+City Hotel,2016,September,Offline TA/TO,8-30,57,14
+City Hotel,2016,September,Offline TA/TO,31-90,150,29
+City Hotel,2016,September,Offline TA/TO,91+,786,346
+City Hotel,2016,September,Online TA,0-7,196,32
+City Hotel,2016,September,Online TA,8-30,411,128
+City Hotel,2016,September,Online TA,31-90,634,233
+City Hotel,2016,September,Online TA,91+,602,278
+City Hotel,2017,April,Aviation,0-7,8,4
+City Hotel,2017,April,Aviation,8-30,8,0
+City Hotel,2017,April,Complementary,0-7,18,6
+City Hotel,2017,April,Complementary,8-30,2,0
+City Hotel,2017,April,Complementary,31-90,2,1
+City Hotel,2017,April,Corporate,0-7,21,3
+City Hotel,2017,April,Corporate,8-30,9,1
+City Hotel,2017,April,Corporate,31-90,52,39
+City Hotel,2017,April,Direct,0-7,64,5
+City Hotel,2017,April,Direct,8-30,69,14
+City Hotel,2017,April,Direct,31-90,92,14
+City Hotel,2017,April,Direct,91+,114,15
+City Hotel,2017,April,Groups,0-7,1,1
+City Hotel,2017,April,Groups,8-30,5,0
+City Hotel,2017,April,Groups,31-90,235,204
+City Hotel,2017,April,Groups,91+,400,292
+City Hotel,2017,April,Offline TA/TO,0-7,18,2
+City Hotel,2017,April,Offline TA/TO,8-30,6,2
+City Hotel,2017,April,Offline TA/TO,31-90,141,20
+City Hotel,2017,April,Offline TA/TO,91+,466,294
+City Hotel,2017,April,Online TA,0-7,135,14
+City Hotel,2017,April,Online TA,8-30,319,128
+City Hotel,2017,April,Online TA,31-90,698,292
+City Hotel,2017,April,Online TA,91+,1036,575
+City Hotel,2017,August,Aviation,0-7,1,1
+City Hotel,2017,August,Complementary,0-7,8,1
+City Hotel,2017,August,Corporate,0-7,24,1
+City Hotel,2017,August,Corporate,8-30,14,0
+City Hotel,2017,August,Corporate,31-90,8,0
+City Hotel,2017,August,Direct,0-7,84,15
+City Hotel,2017,August,Direct,8-30,49,11
+City Hotel,2017,August,Direct,31-90,61,16
+City Hotel,2017,August,Direct,91+,163,32
+City Hotel,2017,August,Groups,0-7,23,3
+City Hotel,2017,August,Groups,8-30,2,0
+City Hotel,2017,August,Groups,31-90,3,0
+City Hotel,2017,August,Groups,91+,143,32
+City Hotel,2017,August,Offline TA/TO,0-7,15,2
+City Hotel,2017,August,Offline TA/TO,8-30,11,1
+City Hotel,2017,August,Offline TA/TO,31-90,19,5
+City Hotel,2017,August,Offline TA/TO,91+,400,88
+City Hotel,2017,August,Online TA,0-7,144,8
+City Hotel,2017,August,Online TA,8-30,206,72
+City Hotel,2017,August,Online TA,31-90,389,176
+City Hotel,2017,August,Online TA,91+,1358,659
+City Hotel,2017,February,Aviation,0-7,1,1
+City Hotel,2017,February,Complementary,0-7,15,2
+City Hotel,2017,February,Complementary,8-30,1,0
+City Hotel,2017,February,Corporate,0-7,39,5
+City Hotel,2017,February,Corporate,8-30,13,0
+City Hotel,2017,February,Corporate,31-90,4,0
+City Hotel,2017,February,Direct,0-7,140,9
+City Hotel,2017,February,Direct,8-30,59,12
+City Hotel,2017,February,Direct,31-90,43,6
+City Hotel,2017,February,Direct,91+,21,12
+City Hotel,2017,February,Groups,0-7,5,2
+City Hotel,2017,February,Groups,8-30,72,16
+City Hotel,2017,February,Groups,31-90,243,160
+City Hotel,2017,February,Groups,91+,223,126
+City Hotel,2017,February,Offline TA/TO,0-7,31,3
+City Hotel,2017,February,Offline TA/TO,8-30,126,40
+City Hotel,2017,February,Offline TA/TO,31-90,59,17
+City Hotel,2017,February,Offline TA/TO,91+,17,3
+City Hotel,2017,February,Online TA,0-7,235,19
+City Hotel,2017,February,Online TA,8-30,506,171
+City Hotel,2017,February,Online TA,31-90,496,238
+City Hotel,2017,February,Online TA,91+,245,129
+City Hotel,2017,January,Aviation,0-7,6,1
+City Hotel,2017,January,Complementary,0-7,12,1
+City Hotel,2017,January,Corporate,0-7,61,2
+City Hotel,2017,January,Corporate,8-30,19,2
+City Hotel,2017,January,Corporate,31-90,104,100
+City Hotel,2017,January,Direct,0-7,104,3
+City Hotel,2017,January,Direct,8-30,35,5
+City Hotel,2017,January,Direct,31-90,29,9
+City Hotel,2017,January,Direct,91+,18,5
+City Hotel,2017,January,Groups,0-7,33,1
+City Hotel,2017,January,Groups,8-30,74,11
+City Hotel,2017,January,Groups,31-90,328,204
+City Hotel,2017,January,Groups,91+,99,98
+City Hotel,2017,January,Offline TA/TO,0-7,33,1
+City Hotel,2017,January,Offline TA/TO,8-30,32,4
+City Hotel,2017,January,Offline TA/TO,31-90,67,51
+City Hotel,2017,January,Offline TA/TO,91+,10,0
+City Hotel,2017,January,Online TA,0-7,232,20
+City Hotel,2017,January,Online TA,8-30,399,161
+City Hotel,2017,January,Online TA,31-90,418,202
+City Hotel,2017,January,Online TA,91+,259,163
+City Hotel,2017,July,Aviation,0-7,3,1
+City Hotel,2017,July,Aviation,8-30,1,0
+City Hotel,2017,July,Complementary,0-7,7,1
+City Hotel,2017,July,Complementary,8-30,3,0
+City Hotel,2017,July,Complementary,31-90,3,0
+City Hotel,2017,July,Corporate,0-7,47,6
+City Hotel,2017,July,Corporate,8-30,26,4
+City Hotel,2017,July,Corporate,31-90,2,1
+City Hotel,2017,July,Corporate,91+,2,0
+City Hotel,2017,July,Direct,0-7,59,4
+City Hotel,2017,July,Direct,8-30,60,4
+City Hotel,2017,July,Direct,31-90,74,7
+City Hotel,2017,July,Direct,91+,169,26
+City Hotel,2017,July,Groups,0-7,1,1
+City Hotel,2017,July,Groups,91+,240,134
+City Hotel,2017,July,Offline TA/TO,0-7,3,0
+City Hotel,2017,July,Offline TA/TO,8-30,8,1
+City Hotel,2017,July,Offline TA/TO,31-90,44,11
+City Hotel,2017,July,Offline TA/TO,91+,435,134
+City Hotel,2017,July,Online TA,0-7,118,14
+City Hotel,2017,July,Online TA,8-30,323,111
+City Hotel,2017,July,Online TA,31-90,437,174
+City Hotel,2017,July,Online TA,91+,1494,690
+City Hotel,2017,June,Aviation,0-7,38,12
+City Hotel,2017,June,Aviation,8-30,2,1
+City Hotel,2017,June,Complementary,0-7,22,2
+City Hotel,2017,June,Complementary,8-30,4,1
+City Hotel,2017,June,Complementary,91+,2,0
+City Hotel,2017,June,Corporate,0-7,34,2
+City Hotel,2017,June,Corporate,8-30,64,17
+City Hotel,2017,June,Corporate,31-90,5,0
+City Hotel,2017,June,Corporate,91+,42,35
+City Hotel,2017,June,Direct,0-7,67,5
+City Hotel,2017,June,Direct,8-30,60,14
+City Hotel,2017,June,Direct,31-90,69,19
+City Hotel,2017,June,Direct,91+,136,31
+City Hotel,2017,June,Groups,0-7,1,0
+City Hotel,2017,June,Groups,8-30,9,2
+City Hotel,2017,June,Groups,31-90,14,11
+City Hotel,2017,June,Groups,91+,565,445
+City Hotel,2017,June,Offline TA/TO,0-7,14,0
+City Hotel,2017,June,Offline TA/TO,8-30,52,17
+City Hotel,2017,June,Offline TA/TO,31-90,51,13
+City Hotel,2017,June,Offline TA/TO,91+,589,387
+City Hotel,2017,June,Online TA,0-7,130,11
+City Hotel,2017,June,Online TA,8-30,303,84
+City Hotel,2017,June,Online TA,31-90,592,223
+City Hotel,2017,June,Online TA,91+,1106,476
+City Hotel,2017,March,Aviation,0-7,14,1
+City Hotel,2017,March,Complementary,0-7,14,0
+City Hotel,2017,March,Complementary,8-30,4,1
+City Hotel,2017,March,Complementary,31-90,5,0
+City Hotel,2017,March,Corporate,0-7,45,1
+City Hotel,2017,March,Corporate,8-30,27,2
+City Hotel,2017,March,Corporate,31-90,9,3
+City Hotel,2017,March,Corporate,91+,9,3
+City Hotel,2017,March,Direct,0-7,104,13
+City Hotel,2017,March,Direct,8-30,63,13
+City Hotel,2017,March,Direct,31-90,70,6
+City Hotel,2017,March,Direct,91+,22,2
+City Hotel,2017,March,Groups,0-7,8,1
+City Hotel,2017,March,Groups,8-30,153,121
+City Hotel,2017,March,Groups,31-90,74,35
+City Hotel,2017,March,Groups,91+,375,167
+City Hotel,2017,March,Offline TA/TO,0-7,26,2
+City Hotel,2017,March,Offline TA/TO,8-30,62,7
+City Hotel,2017,March,Offline TA/TO,31-90,316,162
+City Hotel,2017,March,Offline TA/TO,91+,90,34
+City Hotel,2017,March,Online TA,0-7,233,25
+City Hotel,2017,March,Online TA,8-30,343,116
+City Hotel,2017,March,Online TA,31-90,809,295
+City Hotel,2017,March,Online TA,91+,537,268
+City Hotel,2017,May,Aviation,0-7,24,1
+City Hotel,2017,May,Aviation,8-30,4,0
+City Hotel,2017,May,Complementary,0-7,16,4
+City Hotel,2017,May,Complementary,8-30,11,1
+City Hotel,2017,May,Corporate,0-7,59,2
+City Hotel,2017,May,Corporate,8-30,30,9
+City Hotel,2017,May,Corporate,31-90,15,0
+City Hotel,2017,May,Direct,0-7,68,7
+City Hotel,2017,May,Direct,8-30,66,15
+City Hotel,2017,May,Direct,31-90,72,14
+City Hotel,2017,May,Direct,91+,101,22
+City Hotel,2017,May,Groups,0-7,53,26
+City Hotel,2017,May,Groups,8-30,62,32
+City Hotel,2017,May,Groups,31-90,150,79
+City Hotel,2017,May,Groups,91+,745,669
+City Hotel,2017,May,Offline TA/TO,0-7,32,2
+City Hotel,2017,May,Offline TA/TO,8-30,51,18
+City Hotel,2017,May,Offline TA/TO,31-90,111,35
+City Hotel,2017,May,Offline TA/TO,91+,409,232
+City Hotel,2017,May,Online TA,0-7,151,19
+City Hotel,2017,May,Online TA,8-30,471,167
+City Hotel,2017,May,Online TA,31-90,517,215
+City Hotel,2017,May,Online TA,91+,1338,648
+Resort Hotel,2015,August,Corporate,0-7,9,3
+Resort Hotel,2015,August,Corporate,8-30,8,5
+Resort Hotel,2015,August,Corporate,31-90,1,0
+Resort Hotel,2015,August,Direct,0-7,54,6
+Resort Hotel,2015,August,Direct,8-30,60,14
+Resort Hotel,2015,August,Direct,31-90,136,30
+Resort Hotel,2015,August,Direct,91+,72,10
+Resort Hotel,2015,August,Groups,31-90,16,1
+Resort Hotel,2015,August,Offline TA/TO,0-7,9,0
+Resort Hotel,2015,August,Offline TA/TO,8-30,25,2
+Resort Hotel,2015,August,Offline TA/TO,31-90,159,23
+Resort Hotel,2015,August,Offline TA/TO,91+,141,35
+Resort Hotel,2015,August,Online TA,0-7,102,4
+Resort Hotel,2015,August,Online TA,8-30,100,31
+Resort Hotel,2015,August,Online TA,31-90,329,115
+Resort Hotel,2015,August,Online TA,91+,188,87
+Resort Hotel,2015,December,Complementary,0-7,4,1
+Resort Hotel,2015,December,Complementary,8-30,3,0
+Resort Hotel,2015,December,Corporate,0-7,61,0
+Resort Hotel,2015,December,Corporate,8-30,9,1
+Resort Hotel,2015,December,Direct,0-7,109,3
+Resort Hotel,2015,December,Direct,8-30,48,9
+Resort Hotel,2015,December,Direct,31-90,52,8
+Resort Hotel,2015,December,Direct,91+,14,4
+Resort Hotel,2015,December,Groups,0-7,4,0
+Resort Hotel,2015,December,Groups,8-30,46,8
+Resort Hotel,2015,December,Groups,31-90,82,53
+Resort Hotel,2015,December,Groups,91+,134,52
+Resort Hotel,2015,December,Offline TA/TO,0-7,66,1
+Resort Hotel,2015,December,Offline TA/TO,8-30,82,18
+Resort Hotel,2015,December,Offline TA/TO,31-90,71,8
+Resort Hotel,2015,December,Offline TA/TO,91+,45,10
+Resort Hotel,2015,December,Online TA,0-7,155,22
+Resort Hotel,2015,December,Online TA,8-30,98,21
+Resort Hotel,2015,December,Online TA,31-90,105,54
+Resort Hotel,2015,December,Online TA,91+,78,32
+Resort Hotel,2015,July,Complementary,31-90,1,0
+Resort Hotel,2015,July,Corporate,0-7,18,4
+Resort Hotel,2015,July,Corporate,8-30,3,0
+Resort Hotel,2015,July,Corporate,31-90,2,0
+Resort Hotel,2015,July,Direct,0-7,58,3
+Resort Hotel,2015,July,Direct,8-30,66,8
+Resort Hotel,2015,July,Direct,31-90,80,13
+Resort Hotel,2015,July,Direct,91+,60,7
+Resort Hotel,2015,July,Groups,31-90,20,1
+Resort Hotel,2015,July,Groups,91+,25,25
+Resort Hotel,2015,July,Offline TA/TO,0-7,8,3
+Resort Hotel,2015,July,Offline TA/TO,8-30,17,0
+Resort Hotel,2015,July,Offline TA/TO,31-90,157,27
+Resort Hotel,2015,July,Offline TA/TO,91+,183,26
+Resort Hotel,2015,July,Online TA,0-7,70,6
+Resort Hotel,2015,July,Online TA,8-30,132,31
+Resort Hotel,2015,July,Online TA,31-90,335,104
+Resort Hotel,2015,July,Online TA,91+,143,62
+Resort Hotel,2015,November,Complementary,0-7,5,0
+Resort Hotel,2015,November,Complementary,8-30,7,0
+Resort Hotel,2015,November,Corporate,0-7,100,6
+Resort Hotel,2015,November,Corporate,8-30,80,8
+Resort Hotel,2015,November,Corporate,31-90,159,61
+Resort Hotel,2015,November,Direct,0-7,117,2
+Resort Hotel,2015,November,Direct,8-30,9,0
+Resort Hotel,2015,November,Direct,31-90,11,4
+Resort Hotel,2015,November,Direct,91+,2,0
+Resort Hotel,2015,November,Groups,0-7,2,0
+Resort Hotel,2015,November,Groups,8-30,16,0
+Resort Hotel,2015,November,Groups,31-90,25,9
+Resort Hotel,2015,November,Groups,91+,27,14
+Resort Hotel,2015,November,Offline TA/TO,0-7,73,1
+Resort Hotel,2015,November,Offline TA/TO,8-30,67,9
+Resort Hotel,2015,November,Offline TA/TO,31-90,38,4
+Resort Hotel,2015,November,Offline TA/TO,91+,40,3
+Resort Hotel,2015,November,Online TA,0-7,137,2
+Resort Hotel,2015,November,Online TA,8-30,58,10
+Resort Hotel,2015,November,Online TA,31-90,76,14
+Resort Hotel,2015,November,Online TA,91+,56,38
+Resort Hotel,2015,October,Complementary,0-7,4,0
+Resort Hotel,2015,October,Complementary,8-30,7,0
+Resort Hotel,2015,October,Complementary,31-90,1,0
+Resort Hotel,2015,October,Corporate,0-7,73,8
+Resort Hotel,2015,October,Corporate,8-30,27,2
+Resort Hotel,2015,October,Corporate,31-90,15,2
+Resort Hotel,2015,October,Direct,0-7,105,7
+Resort Hotel,2015,October,Direct,8-30,40,5
+Resort Hotel,2015,October,Direct,31-90,37,4
+Resort Hotel,2015,October,Direct,91+,19,9
+Resort Hotel,2015,October,Groups,0-7,30,3
+Resort Hotel,2015,October,Groups,8-30,3,0
+Resort Hotel,2015,October,Groups,31-90,61,34
+Resort Hotel,2015,October,Groups,91+,345,180
+Resort Hotel,2015,October,Offline TA/TO,0-7,36,3
+Resort Hotel,2015,October,Offline TA/TO,8-30,62,9
+Resort Hotel,2015,October,Offline TA/TO,31-90,78,1
+Resort Hotel,2015,October,Offline TA/TO,91+,176,71
+Resort Hotel,2015,October,Online TA,0-7,144,4
+Resort Hotel,2015,October,Online TA,8-30,89,9
+Resort Hotel,2015,October,Online TA,31-90,125,31
+Resort Hotel,2015,October,Online TA,91+,94,29
+Resort Hotel,2015,September,Complementary,0-7,1,0
+Resort Hotel,2015,September,Corporate,0-7,19,2
+Resort Hotel,2015,September,Corporate,8-30,13,3
+Resort Hotel,2015,September,Corporate,91+,8,0
+Resort Hotel,2015,September,Direct,0-7,54,6
+Resort Hotel,2015,September,Direct,8-30,29,5
+Resort Hotel,2015,September,Direct,31-90,60,10
+Resort Hotel,2015,September,Direct,91+,54,17
+Resort Hotel,2015,September,Groups,0-7,1,1
+Resort Hotel,2015,September,Groups,8-30,2,1
+Resort Hotel,2015,September,Groups,31-90,6,3
+Resort Hotel,2015,September,Groups,91+,306,207
+Resort Hotel,2015,September,Offline TA/TO,0-7,15,4
+Resort Hotel,2015,September,Offline TA/TO,8-30,19,5
+Resort Hotel,2015,September,Offline TA/TO,31-90,92,6
+Resort Hotel,2015,September,Offline TA/TO,91+,418,121
+Resort Hotel,2015,September,Online TA,0-7,55,2
+Resort Hotel,2015,September,Online TA,8-30,49,10
+Resort Hotel,2015,September,Online TA,31-90,194,67
+Resort Hotel,2015,September,Online TA,91+,190,81
+Resort Hotel,2016,April,Complementary,0-7,5,0
+Resort Hotel,2016,April,Complementary,8-30,1,0
+Resort Hotel,2016,April,Complementary,31-90,2,0
+Resort Hotel,2016,April,Corporate,0-7,84,4
+Resort Hotel,2016,April,Corporate,8-30,17,5
+Resort Hotel,2016,April,Corporate,31-90,25,4
+Resort Hotel,2016,April,Direct,0-7,142,9
+Resort Hotel,2016,April,Direct,8-30,55,12
+Resort Hotel,2016,April,Direct,31-90,55,7
+Resort Hotel,2016,April,Direct,91+,20,0
+Resort Hotel,2016,April,Groups,0-7,17,1
+Resort Hotel,2016,April,Groups,8-30,37,6
+Resort Hotel,2016,April,Groups,31-90,144,73
+Resort Hotel,2016,April,Groups,91+,407,224
+Resort Hotel,2016,April,Offline TA/TO,0-7,36,1
+Resort Hotel,2016,April,Offline TA/TO,8-30,45,3
+Resort Hotel,2016,April,Offline TA/TO,31-90,109,11
+Resort Hotel,2016,April,Offline TA/TO,91+,120,7
+Resort Hotel,2016,April,Online TA,0-7,129,3
+Resort Hotel,2016,April,Online TA,8-30,128,36
+Resort Hotel,2016,April,Online TA,31-90,175,64
+Resort Hotel,2016,April,Online TA,91+,114,52
+Resort Hotel,2016,August,Complementary,8-30,1,0
+Resort Hotel,2016,August,Corporate,0-7,3,0
+Resort Hotel,2016,August,Corporate,8-30,2,1
+Resort Hotel,2016,August,Corporate,31-90,3,0
+Resort Hotel,2016,August,Direct,0-7,92,8
+Resort Hotel,2016,August,Direct,8-30,43,5
+Resort Hotel,2016,August,Direct,31-90,79,19
+Resort Hotel,2016,August,Direct,91+,115,30
+Resort Hotel,2016,August,Groups,91+,6,6
+Resort Hotel,2016,August,Offline TA/TO,0-7,3,0
+Resort Hotel,2016,August,Offline TA/TO,8-30,7,1
+Resort Hotel,2016,August,Offline TA/TO,31-90,19,2
+Resort Hotel,2016,August,Offline TA/TO,91+,256,46
+Resort Hotel,2016,August,Online TA,0-7,109,10
+Resort Hotel,2016,August,Online TA,8-30,194,64
+Resort Hotel,2016,August,Online TA,31-90,271,124
+Resort Hotel,2016,August,Online TA,91+,482,262
+Resort Hotel,2016,December,Complementary,0-7,9,0
+Resort Hotel,2016,December,Complementary,8-30,9,1
+Resort Hotel,2016,December,Complementary,31-90,6,1
+Resort Hotel,2016,December,Complementary,91+,1,0
+Resort Hotel,2016,December,Corporate,0-7,61,3
+Resort Hotel,2016,December,Corporate,8-30,11,2
+Resort Hotel,2016,December,Corporate,31-90,1,0
+Resort Hotel,2016,December,Direct,0-7,107,4
+Resort Hotel,2016,December,Direct,8-30,38,10
+Resort Hotel,2016,December,Direct,31-90,51,10
+Resort Hotel,2016,December,Direct,91+,48,9
+Resort Hotel,2016,December,Groups,0-7,10,1
+Resort Hotel,2016,December,Groups,8-30,74,19
+Resort Hotel,2016,December,Groups,31-90,52,2
+Resort Hotel,2016,December,Groups,91+,87,50
+Resort Hotel,2016,December,Offline TA/TO,0-7,30,3
+Resort Hotel,2016,December,Offline TA/TO,8-30,21,1
+Resort Hotel,2016,December,Offline TA/TO,31-90,71,7
+Resort Hotel,2016,December,Offline TA/TO,91+,27,6
+Resort Hotel,2016,December,Online TA,0-7,143,7
+Resort Hotel,2016,December,Online TA,8-30,118,22
+Resort Hotel,2016,December,Online TA,31-90,203,63
+Resort Hotel,2016,December,Online TA,91+,204,105
+Resort Hotel,2016,February,Complementary,0-7,9,0
+Resort Hotel,2016,February,Complementary,8-30,2,0
+Resort Hotel,2016,February,Complementary,31-90,1,0
+Resort Hotel,2016,February,Corporate,0-7,97,5
+Resort Hotel,2016,February,Corporate,8-30,18,2
+Resort Hotel,2016,February,Corporate,31-90,2,0
+Resort Hotel,2016,February,Direct,0-7,216,9
+Resort Hotel,2016,February,Direct,8-30,47,2
+Resort Hotel,2016,February,Direct,31-90,17,6
+Resort Hotel,2016,February,Direct,91+,5,2
+Resort Hotel,2016,February,Groups,0-7,7,0
+Resort Hotel,2016,February,Groups,31-90,132,103
+Resort Hotel,2016,February,Groups,91+,214,159
+Resort Hotel,2016,February,Offline TA/TO,0-7,112,6
+Resort Hotel,2016,February,Offline TA/TO,8-30,91,4
+Resort Hotel,2016,February,Offline TA/TO,31-90,49,5
+Resort Hotel,2016,February,Offline TA/TO,91+,24,3
+Resort Hotel,2016,February,Online TA,0-7,194,7
+Resort Hotel,2016,February,Online TA,8-30,157,29
+Resort Hotel,2016,February,Online TA,31-90,90,49
+Resort Hotel,2016,February,Online TA,91+,36,16
+Resort Hotel,2016,January,Complementary,0-7,5,0
+Resort Hotel,2016,January,Complementary,8-30,2,1
+Resort Hotel,2016,January,Corporate,0-7,72,4
+Resort Hotel,2016,January,Corporate,8-30,11,0
+Resort Hotel,2016,January,Direct,0-7,191,3
+Resort Hotel,2016,January,Direct,8-30,22,2
+Resort Hotel,2016,January,Direct,31-90,11,0
+Resort Hotel,2016,January,Direct,91+,2,2
+Resort Hotel,2016,January,Groups,0-7,19,5
+Resort Hotel,2016,January,Groups,91+,25,25
+Resort Hotel,2016,January,Offline TA/TO,0-7,86,2
+Resort Hotel,2016,January,Offline TA/TO,8-30,31,3
+Resort Hotel,2016,January,Offline TA/TO,31-90,30,1
+Resort Hotel,2016,January,Offline TA/TO,91+,12,4
+Resort Hotel,2016,January,Online TA,0-7,187,13
+Resort Hotel,2016,January,Online TA,8-30,107,26
+Resort Hotel,2016,January,Online TA,31-90,36,13
+Resort Hotel,2016,January,Online TA,91+,35,15
+Resort Hotel,2016,July,Complementary,0-7,2,1
+Resort Hotel,2016,July,Complementary,8-30,2,0
+Resort Hotel,2016,July,Complementary,31-90,1,0
+Resort Hotel,2016,July,Corporate,0-7,19,2
+Resort Hotel,2016,July,Corporate,8-30,11,6
+Resort Hotel,2016,July,Corporate,31-90,2,0
+Resort Hotel,2016,July,Direct,0-7,72,9
+Resort Hotel,2016,July,Direct,8-30,48,17
+Resort Hotel,2016,July,Direct,31-90,34,7
+Resort Hotel,2016,July,Direct,91+,108,22
+Resort Hotel,2016,July,Groups,31-90,6,0
+Resort Hotel,2016,July,Groups,91+,7,7
+Resort Hotel,2016,July,Offline TA/TO,0-7,6,0
+Resort Hotel,2016,July,Offline TA/TO,8-30,6,3
+Resort Hotel,2016,July,Offline TA/TO,31-90,8,0
+Resort Hotel,2016,July,Offline TA/TO,91+,320,47
+Resort Hotel,2016,July,Online TA,0-7,91,3
+Resort Hotel,2016,July,Online TA,8-30,149,45
+Resort Hotel,2016,July,Online TA,31-90,157,70
+Resort Hotel,2016,July,Online TA,91+,392,217
+Resort Hotel,2016,June,Complementary,0-7,1,0
+Resort Hotel,2016,June,Complementary,31-90,1,0
+Resort Hotel,2016,June,Corporate,0-7,33,5
+Resort Hotel,2016,June,Corporate,8-30,14,3
+Resort Hotel,2016,June,Corporate,31-90,4,0
+Resort Hotel,2016,June,Direct,0-7,67,5
+Resort Hotel,2016,June,Direct,8-30,17,3
+Resort Hotel,2016,June,Direct,31-90,25,10
+Resort Hotel,2016,June,Direct,91+,84,12
+Resort Hotel,2016,June,Groups,0-7,1,1
+Resort Hotel,2016,June,Groups,8-30,1,1
+Resort Hotel,2016,June,Groups,91+,76,50
+Resort Hotel,2016,June,Offline TA/TO,0-7,10,0
+Resort Hotel,2016,June,Offline TA/TO,8-30,8,0
+Resort Hotel,2016,June,Offline TA/TO,31-90,20,0
+Resort Hotel,2016,June,Offline TA/TO,91+,356,29
+Resort Hotel,2016,June,Online TA,0-7,64,10
+Resort Hotel,2016,June,Online TA,8-30,105,26
+Resort Hotel,2016,June,Online TA,31-90,116,49
+Resort Hotel,2016,June,Online TA,91+,366,172
+Resort Hotel,2016,March,Complementary,0-7,6,2
+Resort Hotel,2016,March,Complementary,31-90,1,1
+Resort Hotel,2016,March,Corporate,0-7,92,8
+Resort Hotel,2016,March,Corporate,8-30,16,2
+Resort Hotel,2016,March,Corporate,31-90,3,0
+Resort Hotel,2016,March,Direct,0-7,179,9
+Resort Hotel,2016,March,Direct,8-30,49,6
+Resort Hotel,2016,March,Direct,31-90,33,3
+Resort Hotel,2016,March,Direct,91+,10,3
+Resort Hotel,2016,March,Groups,0-7,6,0
+Resort Hotel,2016,March,Groups,8-30,39,7
+Resort Hotel,2016,March,Groups,31-90,74,25
+Resort Hotel,2016,March,Groups,91+,185,66
+Resort Hotel,2016,March,Offline TA/TO,0-7,89,2
+Resort Hotel,2016,March,Offline TA/TO,8-30,101,17
+Resort Hotel,2016,March,Offline TA/TO,31-90,119,27
+Resort Hotel,2016,March,Offline TA/TO,91+,98,23
+Resort Hotel,2016,March,Online TA,0-7,208,9
+Resort Hotel,2016,March,Online TA,8-30,177,36
+Resort Hotel,2016,March,Online TA,31-90,204,75
+Resort Hotel,2016,March,Online TA,91+,89,48
+Resort Hotel,2016,May,Complementary,0-7,2,0
+Resort Hotel,2016,May,Complementary,8-30,1,0
+Resort Hotel,2016,May,Complementary,31-90,1,1
+Resort Hotel,2016,May,Complementary,91+,4,2
+Resort Hotel,2016,May,Corporate,0-7,68,4
+Resort Hotel,2016,May,Corporate,8-30,23,4
+Resort Hotel,2016,May,Corporate,31-90,3,1
+Resort Hotel,2016,May,Direct,0-7,85,9
+Resort Hotel,2016,May,Direct,8-30,38,8
+Resort Hotel,2016,May,Direct,31-90,41,2
+Resort Hotel,2016,May,Direct,91+,35,10
+Resort Hotel,2016,May,Groups,0-7,12,8
+Resort Hotel,2016,May,Groups,8-30,75,31
+Resort Hotel,2016,May,Groups,31-90,31,22
+Resort Hotel,2016,May,Groups,91+,373,121
+Resort Hotel,2016,May,Offline TA/TO,0-7,25,4
+Resort Hotel,2016,May,Offline TA/TO,8-30,12,0
+Resort Hotel,2016,May,Offline TA/TO,31-90,68,8
+Resort Hotel,2016,May,Offline TA/TO,91+,252,37
+Resort Hotel,2016,May,Online TA,0-7,112,6
+Resort Hotel,2016,May,Online TA,8-30,75,19
+Resort Hotel,2016,May,Online TA,31-90,177,68
+Resort Hotel,2016,May,Online TA,91+,289,114
+Resort Hotel,2016,November,Complementary,0-7,6,0
+Resort Hotel,2016,November,Complementary,8-30,3,1
+Resort Hotel,2016,November,Complementary,31-90,4,1
+Resort Hotel,2016,November,Corporate,0-7,78,5
+Resort Hotel,2016,November,Corporate,8-30,14,1
+Resort Hotel,2016,November,Corporate,31-90,8,1
+Resort Hotel,2016,November,Direct,0-7,107,5
+Resort Hotel,2016,November,Direct,8-30,33,3
+Resort Hotel,2016,November,Direct,31-90,37,7
+Resort Hotel,2016,November,Direct,91+,5,0
+Resort Hotel,2016,November,Groups,0-7,3,0
+Resort Hotel,2016,November,Groups,8-30,28,4
+Resort Hotel,2016,November,Groups,31-90,18,5
+Resort Hotel,2016,November,Groups,91+,83,65
+Resort Hotel,2016,November,Offline TA/TO,0-7,38,1
+Resort Hotel,2016,November,Offline TA/TO,8-30,71,3
+Resort Hotel,2016,November,Offline TA/TO,31-90,87,0
+Resort Hotel,2016,November,Offline TA/TO,91+,14,1
+Resort Hotel,2016,November,Online TA,0-7,153,7
+Resort Hotel,2016,November,Online TA,8-30,145,25
+Resort Hotel,2016,November,Online TA,31-90,284,90
+Resort Hotel,2016,November,Online TA,91+,113,51
+Resort Hotel,2016,October,Complementary,0-7,4,0
+Resort Hotel,2016,October,Complementary,8-30,4,2
+Resort Hotel,2016,October,Complementary,31-90,1,1
+Resort Hotel,2016,October,Complementary,91+,3,2
+Resort Hotel,2016,October,Corporate,0-7,51,5
+Resort Hotel,2016,October,Corporate,8-30,23,4
+Resort Hotel,2016,October,Corporate,31-90,8,0
+Resort Hotel,2016,October,Direct,0-7,119,7
+Resort Hotel,2016,October,Direct,8-30,70,9
+Resort Hotel,2016,October,Direct,31-90,40,6
+Resort Hotel,2016,October,Direct,91+,33,5
+Resort Hotel,2016,October,Groups,0-7,27,8
+Resort Hotel,2016,October,Groups,8-30,87,18
+Resort Hotel,2016,October,Groups,31-90,32,4
+Resort Hotel,2016,October,Groups,91+,480,133
+Resort Hotel,2016,October,Offline TA/TO,0-7,24,1
+Resort Hotel,2016,October,Offline TA/TO,8-30,32,3
+Resort Hotel,2016,October,Offline TA/TO,31-90,67,4
+Resort Hotel,2016,October,Offline TA/TO,91+,121,32
+Resort Hotel,2016,October,Online TA,0-7,120,9
+Resort Hotel,2016,October,Online TA,8-30,122,38
+Resort Hotel,2016,October,Online TA,31-90,214,93
+Resort Hotel,2016,October,Online TA,91+,302,183
+Resort Hotel,2016,September,Complementary,8-30,2,1
+Resort Hotel,2016,September,Complementary,31-90,1,0
+Resort Hotel,2016,September,Corporate,0-7,18,1
+Resort Hotel,2016,September,Corporate,8-30,14,4
+Resort Hotel,2016,September,Corporate,91+,17,0
+Resort Hotel,2016,September,Direct,0-7,69,4
+Resort Hotel,2016,September,Direct,8-30,58,13
+Resort Hotel,2016,September,Direct,31-90,30,6
+Resort Hotel,2016,September,Direct,91+,61,14
+Resort Hotel,2016,September,Groups,0-7,3,0
+Resort Hotel,2016,September,Groups,8-30,16,0
+Resort Hotel,2016,September,Groups,31-90,2,0
+Resort Hotel,2016,September,Groups,91+,274,103
+Resort Hotel,2016,September,Offline TA/TO,0-7,4,0
+Resort Hotel,2016,September,Offline TA/TO,8-30,5,2
+Resort Hotel,2016,September,Offline TA/TO,31-90,14,4
+Resort Hotel,2016,September,Offline TA/TO,91+,318,58
+Resort Hotel,2016,September,Online TA,0-7,72,6
+Resort Hotel,2016,September,Online TA,8-30,89,25
+Resort Hotel,2016,September,Online TA,31-90,139,74
+Resort Hotel,2016,September,Online TA,91+,317,140
+Resort Hotel,2017,April,Complementary,0-7,6,0
+Resort Hotel,2017,April,Complementary,8-30,5,3
+Resort Hotel,2017,April,Complementary,91+,1,0
+Resort Hotel,2017,April,Corporate,0-7,57,7
+Resort Hotel,2017,April,Corporate,8-30,40,17
+Resort Hotel,2017,April,Corporate,31-90,7,0
+Resort Hotel,2017,April,Direct,0-7,89,4
+Resort Hotel,2017,April,Direct,8-30,28,4
+Resort Hotel,2017,April,Direct,31-90,67,7
+Resort Hotel,2017,April,Direct,91+,40,9
+Resort Hotel,2017,April,Groups,0-7,3,1
+Resort Hotel,2017,April,Groups,8-30,15,3
+Resort Hotel,2017,April,Groups,31-90,41,2
+Resort Hotel,2017,April,Groups,91+,324,94
+Resort Hotel,2017,April,Offline TA/TO,0-7,20,0
+Resort Hotel,2017,April,Offline TA/TO,8-30,28,2
+Resort Hotel,2017,April,Offline TA/TO,31-90,68,18
+Resort Hotel,2017,April,Offline TA/TO,91+,65,9
+Resort Hotel,2017,April,Online TA,0-7,111,7
+Resort Hotel,2017,April,Online TA,8-30,151,39
+Resort Hotel,2017,April,Online TA,31-90,266,119
+Resort Hotel,2017,April,Online TA,91+,310,192
+Resort Hotel,2017,August,Complementary,0-7,4,0
+Resort Hotel,2017,August,Corporate,0-7,7,0
+Resort Hotel,2017,August,Corporate,8-30,2,1
+Resort Hotel,2017,August,Corporate,31-90,5,1
+Resort Hotel,2017,August,Direct,0-7,76,9
+Resort Hotel,2017,August,Direct,8-30,44,10
+Resort Hotel,2017,August,Direct,31-90,46,11
+Resort Hotel,2017,August,Direct,91+,144,30
+Resort Hotel,2017,August,Offline TA/TO,0-7,9,1
+Resort Hotel,2017,August,Offline TA/TO,8-30,41,7
+Resort Hotel,2017,August,Offline TA/TO,31-90,40,17
+Resort Hotel,2017,August,Offline TA/TO,91+,227,41
+Resort Hotel,2017,August,Online TA,0-7,122,11
+Resort Hotel,2017,August,Online TA,8-30,169,59
+Resort Hotel,2017,August,Online TA,31-90,261,122
+Resort Hotel,2017,August,Online TA,91+,603,373
+Resort Hotel,2017,February,Complementary,0-7,2,1
+Resort Hotel,2017,February,Complementary,8-30,2,0
+Resort Hotel,2017,February,Complementary,31-90,1,1
+Resort Hotel,2017,February,Complementary,91+,1,0
+Resort Hotel,2017,February,Corporate,0-7,72,7
+Resort Hotel,2017,February,Corporate,8-30,52,7
+Resort Hotel,2017,February,Corporate,31-90,63,25
+Resort Hotel,2017,February,Direct,0-7,231,11
+Resort Hotel,2017,February,Direct,8-30,60,8
+Resort Hotel,2017,February,Direct,31-90,34,15
+Resort Hotel,2017,February,Direct,91+,10,2
+Resort Hotel,2017,February,Groups,0-7,15,8
+Resort Hotel,2017,February,Groups,8-30,50,13
+Resort Hotel,2017,February,Groups,31-90,26,25
+Resort Hotel,2017,February,Groups,91+,66,29
+Resort Hotel,2017,February,Offline TA/TO,0-7,48,2
+Resort Hotel,2017,February,Offline TA/TO,8-30,62,6
+Resort Hotel,2017,February,Offline TA/TO,31-90,30,6
+Resort Hotel,2017,February,Offline TA/TO,91+,37,6
+Resort Hotel,2017,February,Online TA,0-7,185,15
+Resort Hotel,2017,February,Online TA,8-30,213,61
+Resort Hotel,2017,February,Online TA,31-90,203,82
+Resort Hotel,2017,February,Online TA,91+,120,58
+Resort Hotel,2017,January,Complementary,0-7,8,2
+Resort Hotel,2017,January,Complementary,8-30,1,1
+Resort Hotel,2017,January,Corporate,0-7,92,9
+Resort Hotel,2017,January,Corporate,8-30,15,1
+Resort Hotel,2017,January,Corporate,31-90,1,0
+Resort Hotel,2017,January,Direct,0-7,234,8
+Resort Hotel,2017,January,Direct,8-30,20,3
+Resort Hotel,2017,January,Direct,31-90,30,5
+Resort Hotel,2017,January,Direct,91+,12,3
+Resort Hotel,2017,January,Groups,0-7,42,4
+Resort Hotel,2017,January,Groups,8-30,21,6
+Resort Hotel,2017,January,Groups,31-90,110,12
+Resort Hotel,2017,January,Groups,91+,10,0
+Resort Hotel,2017,January,Offline TA/TO,0-7,53,1
+Resort Hotel,2017,January,Offline TA/TO,8-30,28,3
+Resort Hotel,2017,January,Offline TA/TO,31-90,13,0
+Resort Hotel,2017,January,Offline TA/TO,91+,11,1
+Resort Hotel,2017,January,Online TA,0-7,224,7
+Resort Hotel,2017,January,Online TA,8-30,138,32
+Resort Hotel,2017,January,Online TA,31-90,154,64
+Resort Hotel,2017,January,Online TA,91+,92,44
+Resort Hotel,2017,July,Complementary,0-7,1,1
+Resort Hotel,2017,July,Complementary,8-30,2,0
+Resort Hotel,2017,July,Complementary,31-90,3,1
+Resort Hotel,2017,July,Corporate,0-7,11,2
+Resort Hotel,2017,July,Corporate,8-30,16,8
+Resort Hotel,2017,July,Corporate,31-90,27,24
+Resort Hotel,2017,July,Direct,0-7,84,13
+Resort Hotel,2017,July,Direct,8-30,41,13
+Resort Hotel,2017,July,Direct,31-90,47,17
+Resort Hotel,2017,July,Direct,91+,174,47
+Resort Hotel,2017,July,Groups,91+,5,0
+Resort Hotel,2017,July,Offline TA/TO,0-7,1,0
+Resort Hotel,2017,July,Offline TA/TO,8-30,11,2
+Resort Hotel,2017,July,Offline TA/TO,31-90,18,2
+Resort Hotel,2017,July,Offline TA/TO,91+,201,34
+Resort Hotel,2017,July,Online TA,0-7,136,13
+Resort Hotel,2017,July,Online TA,8-30,134,44
+Resort Hotel,2017,July,Online TA,31-90,148,73
+Resort Hotel,2017,July,Online TA,91+,694,366
+Resort Hotel,2017,June,Complementary,0-7,9,1
+Resort Hotel,2017,June,Complementary,8-30,1,0
+Resort Hotel,2017,June,Corporate,0-7,37,1
+Resort Hotel,2017,June,Corporate,8-30,17,6
+Resort Hotel,2017,June,Corporate,31-90,31,20
+Resort Hotel,2017,June,Corporate,91+,1,0
+Resort Hotel,2017,June,Direct,0-7,91,6
+Resort Hotel,2017,June,Direct,8-30,42,11
+Resort Hotel,2017,June,Direct,31-90,22,1
+Resort Hotel,2017,June,Direct,91+,103,23
+Resort Hotel,2017,June,Groups,91+,64,39
+Resort Hotel,2017,June,Offline TA/TO,0-7,9,1
+Resort Hotel,2017,June,Offline TA/TO,8-30,27,3
+Resort Hotel,2017,June,Offline TA/TO,31-90,33,7
+Resort Hotel,2017,June,Offline TA/TO,91+,297,86
+Resort Hotel,2017,June,Online TA,0-7,86,17
+Resort Hotel,2017,June,Online TA,8-30,107,41
+Resort Hotel,2017,June,Online TA,31-90,124,59
+Resort Hotel,2017,June,Online TA,91+,575,309
+Resort Hotel,2017,March,Complementary,0-7,4,1
+Resort Hotel,2017,March,Complementary,8-30,4,0
+Resort Hotel,2017,March,Complementary,31-90,2,0
+Resort Hotel,2017,March,Corporate,0-7,90,5
+Resort Hotel,2017,March,Corporate,8-30,41,1
+Resort Hotel,2017,March,Corporate,31-90,6,0
+Resort Hotel,2017,March,Corporate,91+,21,5
+Resort Hotel,2017,March,Direct,0-7,128,8
+Resort Hotel,2017,March,Direct,8-30,67,13
+Resort Hotel,2017,March,Direct,31-90,35,4
+Resort Hotel,2017,March,Direct,91+,25,7
+Resort Hotel,2017,March,Groups,0-7,91,0
+Resort Hotel,2017,March,Groups,8-30,19,12
+Resort Hotel,2017,March,Groups,31-90,77,41
+Resort Hotel,2017,March,Groups,91+,293,144
+Resort Hotel,2017,March,Offline TA/TO,0-7,25,2
+Resort Hotel,2017,March,Offline TA/TO,8-30,28,5
+Resort Hotel,2017,March,Offline TA/TO,31-90,47,1
+Resort Hotel,2017,March,Offline TA/TO,91+,51,4
+Resort Hotel,2017,March,Online TA,0-7,96,4
+Resort Hotel,2017,March,Online TA,8-30,113,34
+Resort Hotel,2017,March,Online TA,31-90,117,33
+Resort Hotel,2017,March,Online TA,91+,178,70
+Resort Hotel,2017,May,Complementary,0-7,3,0
+Resort Hotel,2017,May,Complementary,8-30,4,1
+Resort Hotel,2017,May,Complementary,31-90,1,1
+Resort Hotel,2017,May,Corporate,0-7,34,1
+Resort Hotel,2017,May,Corporate,8-30,18,3
+Resort Hotel,2017,May,Corporate,31-90,15,9
+Resort Hotel,2017,May,Direct,0-7,91,4
+Resort Hotel,2017,May,Direct,8-30,27,4
+Resort Hotel,2017,May,Direct,31-90,34,5
+Resort Hotel,2017,May,Direct,91+,48,16
+Resort Hotel,2017,May,Groups,8-30,1,0
+Resort Hotel,2017,May,Groups,31-90,10,8
+Resort Hotel,2017,May,Groups,91+,232,88
+Resort Hotel,2017,May,Offline TA/TO,0-7,24,6
+Resort Hotel,2017,May,Offline TA/TO,8-30,24,3
+Resort Hotel,2017,May,Offline TA/TO,31-90,36,2
+Resort Hotel,2017,May,Offline TA/TO,91+,311,48
+Resort Hotel,2017,May,Online TA,0-7,158,11
+Resort Hotel,2017,May,Online TA,8-30,131,42
+Resort Hotel,2017,May,Online TA,31-90,184,85
+Resort Hotel,2017,May,Online TA,91+,371,208
