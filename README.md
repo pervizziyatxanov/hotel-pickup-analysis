@@ -1,5 +1,7 @@
 # Hotel cancellations and booking pace
 
+https://github.com/user-attachments/assets/ef3cb26b-8445-4305-b859-d6a8fc88de2c
+
 **Two separate datasets.** The [Python analysis](portugal.py) uses statsmodels to estimate how cancellation odds for observed bookings in Portugal vary with booking lead time. A [separate analysis of simulated bookings](pickup.py) tracks the change in rooms booked as arrival approaches. The datasets are never pooled.
 
 ## 1. Observed reservations in Portugal, 2015–2017
